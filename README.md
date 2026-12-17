@@ -1,4 +1,4 @@
-# Student Management API
+# Task Management API
 
 A simple REST API built using FastAPI.
 
